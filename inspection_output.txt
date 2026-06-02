@@ -1,0 +1,8 @@
+Genes: 20952
+CpGs: 18471771
+DMR candidate regions (raw): 2767128
+DMRs filtered (L>=5, width>=100bp): 512739
+  Hyper (value>0.1): 13802
+  Hypo (value<-0.1): 498937
+H3K27ac peaks: 0
+H3K27me3 peaks: 0

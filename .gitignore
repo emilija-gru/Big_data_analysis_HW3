@@ -1,0 +1,16 @@
+# Duomenys - nekeliam į GitHub (1.5G)
+data/
+
+# Dideli duomenų formatai
+*.bigWig
+*.bw
+*.bed.gz
+*.bam
+*.bai
+*.fastq.gz
+*.fq.gz
+
+# Sistemos / R failai
+.DS_Store
+.Rhistory
+.RData
